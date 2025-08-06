@@ -1,0 +1,28 @@
+# Packer files
+*.pkrvars.hcl
+packer_cache/
+*.log
+manifest.json
+
+# Secrets & Keys
+.env
+*.pem
+*.key
+*secret*
+auth-key*
+tailscale-key*
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporary
+*.tmp
+.tmp/
+*.bak
+
+# AWS
+.aws/
