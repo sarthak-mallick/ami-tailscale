@@ -1,4 +1,4 @@
-# Tailscale AMI Builder
+# Tailscale Builder
 
 Build a custom Ubuntu 24.04 LTS AMI with Tailscale VPN pre-installed for accessing private EKS clusters.
 
